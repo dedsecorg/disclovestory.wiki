@@ -1,5 +1,3 @@
---Tutorial --
-
 Put files you wanna transfer in files.
 Use formatandcopy.bat file to start.
 Chose if you wanna read help lines (this document).
